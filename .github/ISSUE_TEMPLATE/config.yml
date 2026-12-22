@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private matters and security
+    url: https://github.com/prfox-dev/feedback#keep-your-code-private
+    about: For anything that involves private code, and for security problems, write to hey@prfox.dev instead of opening an issue.
+  - name: prfox.dev
+    url: https://prfox.dev
+    about: What prfox is and how to get it.

@@ -1,0 +1,74 @@
+name: Bug report
+description: Something does not work, a run fails, or a story is wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Do not paste code, diffs, stories, file paths or repository names that are not public; describe the problem in general terms. We will ask if we need more.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. Include error messages as text.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you can, the steps that make it happen again.
+      placeholder: |
+        1. Open New Story
+        2. ...
+  - type: input
+    id: prfox-version
+    attributes:
+      label: prfox version
+      description: Shown at the bottom of the New Story view, for example 0.9.0.
+    validations:
+      required: true
+  - type: input
+    id: vscode-version
+    attributes:
+      label: VS Code version
+      description: From Help › About, for example 1.107.1. Name the editor if it is not VS Code, such as Cursor.
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux
+        - macOS
+        - Windows
+        - Remote or dev container
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Model provider
+      description: The API prfox sent the run to, as shown above Explain as Story.
+      options:
+        - GitHub Copilot
+        - OpenAI
+        - OpenRouter
+        - Anthropic
+        - Mistral
+        - Not about a run
+    validations:
+      required: true
+  - type: input
+    id: change
+    attributes:
+      label: The change explained
+      description: Its rough size and languages, for example "about 300 changed lines of Rust and TypeScript". For a public repository, a link to the pull request or commits helps most.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Privacy
+      options:
+        - label: This issue contains no private code, diffs, stories, file paths or repository names.
+          required: true
