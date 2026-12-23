@@ -7,6 +7,10 @@
 <p align="center">Bug reports, ideas and questions for prfox, the VS Code extension that explains a change in your code as a story you read step by step.</p>
 
 <p align="center">
+  <b><a href="https://marketplace.visualstudio.com/items?itemName=prfox.prfox">Install from the VS Code Marketplace</a></b> · <a href="https://open-vsx.org/extension/prfox/prfox">Open VSX</a>
+</p>
+
+<p align="center">
   <a href="https://prfox.dev">prfox.dev</a> · <a href="mailto:hey@prfox.dev">hey@prfox.dev</a>
 </p>
 
